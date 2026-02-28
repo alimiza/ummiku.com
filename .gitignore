@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build configuration (tidak perlu untuk production static site)
+package.json
+tailwind.config.js
+postcss.config.js
+
+# Source files (CSS sudah inline di HTML)
+src/
+
+# Build outputs
+dist/
+*.min.js
+*.min.css
+
+# Generated CSS (sudah inline di HTML)
+assets/css/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+tmp/
+temp/
+
+# MD files
+*.md
