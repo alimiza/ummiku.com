@@ -1,0 +1,7 @@
+services:
+  ummiku:
+    image: alimiza/ummiku:latest
+    container_name: ummiku
+    restart: unless-stopped
+    ports:
+      - "8082:80"
